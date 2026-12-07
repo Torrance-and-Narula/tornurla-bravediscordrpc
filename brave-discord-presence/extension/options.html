@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Brave Discord Presence — Settings</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="options-body">
+  <div class="row header">
+    <div>
+      <h1 class="title" style="font-size: 20px;">Brave Discord Presence</h1>
+      <p class="subtitle">Settings save automatically via chrome.storage.sync and apply instantly.</p>
+    </div>
+    <span id="saveStatus" class="save-status hidden">Saved</span>
+  </div>
+
+  <section class="card">
+    <h2 class="section-title">General</h2>
+
+    <div class="toggle-row">
+      <div>
+        <div class="field-label" style="margin: 0;">Enable Rich Presence</div>
+        <div class="hint" style="margin: 0;">Broadcast active browsing site to Discord</div>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="enabled" />
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="toggle-row">
+      <div>
+        <div class="field-label" style="margin: 0;">Show page title</div>
+        <div class="hint" style="margin: 0;">Display tab title as the second line below site name</div>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="showTitle" />
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="toggle-row">
+      <div>
+        <div class="field-label" style="margin: 0;">Reset timer on site change</div>
+        <div class="hint" style="margin: 0;">Off = continuous browser timer across tabs; On = reset per domain</div>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="resetTimerOnDomainChange" />
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="toggle-row">
+      <div>
+        <div class="field-label" style="margin: 0;">Ignore private / incognito windows</div>
+        <div class="hint" style="margin: 0;">Never show Private browsing activity</div>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="ignoreIncognito" />
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="toggle-row">
+      <div>
+        <div class="field-label" style="margin: 0;">Clear when Brave loses focus</div>
+        <div class="hint" style="margin: 0;">Turn off for infinite (keep presence active while using other apps)</div>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="clearOnIdle" />
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="field" id="idleTimeoutField" style="margin-top: 10px;">
+      <label class="field-label" for="idleTimeoutSeconds">Idle timeout before clearing (seconds)</label>
+      <input type="number" id="idleTimeoutSeconds" min="0" max="3600" step="1" />
+      <div class="hint">Clears presence when Brave loses focus for longer than this duration (0 = immediate).</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 class="section-title">Companion Connection</h2>
+
+    <div class="grid-2">
+      <div class="field">
+        <label class="field-label" for="port">Local companion port</label>
+        <input type="number" id="port" min="1" max="65535" step="1" />
+        <div class="hint">Must match <code>port</code> in <code>companion/config.json</code> (default 45721).</div>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="clientId">Discord Application Client ID</label>
+        <input type="text" id="clientId" placeholder="Optional override (or set in config.json)" />
+        <div class="hint">17–20 digit ID from Discord Developer Portal. Leave blank to use config.json.</div>
+      </div>
+    </div>
+
+    <div class="row" style="margin-top: 10px;">
+      <span id="testResult" class="subtitle">Click Test to check companion &amp; Discord IPC.</span>
+      <button id="testBtn" class="btn" type="button">Test connection</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 class="section-title">Domain Privacy Rules</h2>
+
+    <div class="field">
+      <label class="field-label" for="filterMode">Filtering mode</label>
+      <select id="filterMode">
+        <option value="blocklist">Blocklist — show all sites except blocked domains</option>
+        <option value="allowlist">Allowlist — only show domains listed below</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label class="field-label" for="blocklist">Blocked domains (one per line)</label>
+      <textarea id="blocklist" placeholder="mail.google.com&#10;chase.com&#10;1password.com"></textarea>
+      <div class="hint">Blocked domains (and their subdomains) never show, even in Allowlist mode.</div>
+    </div>
+
+    <div class="field" id="allowlistField">
+      <label class="field-label" for="allowlist">Allowed domains (one per line, used in Allowlist mode)</label>
+      <textarea id="allowlist" placeholder="chess.com&#10;github.com&#10;youtube.com"></textarea>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 class="section-title">Custom Display Names</h2>
+    <div class="field">
+      <label class="field-label" for="customNames">Domain mappings (one per line: <code>domain = Display Name</code>)</label>
+      <textarea id="customNames" placeholder="chess.com = Chess.com&#10;rumble.com = Rumble"></textarea>
+      <div class="hint">Overrides the default capitalized domain name. Also accepts <code>-&gt;</code> or <code>:</code>.</div>
+    </div>
+  </section>
+
+  <div class="row">
+    <span class="subtitle">Internal pages (brave://, chrome://, file://, new tab) are always hidden.</span>
+    <button id="resetBtn" class="btn" type="button">Reset defaults</button>
+  </div>
+
+  <script type="module" src="options.js"></script>
+</body>
+</html>

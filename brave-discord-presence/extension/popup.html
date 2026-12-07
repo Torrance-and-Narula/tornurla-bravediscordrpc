@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Brave Discord Presence</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="popup-body">
+  <div class="row header">
+    <div>
+      <h1 class="title">Brave Presence</h1>
+      <p class="subtitle" id="subtitleText">Loading...</p>
+    </div>
+    <label class="switch" title="Enable or disable Rich Presence">
+      <input type="checkbox" id="enabledToggle" />
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="card">
+    <div class="badge">
+      <span class="dot" id="statusDot"></span>
+      <span id="statusText">Checking companion...</span>
+    </div>
+
+    <div id="previewBox" class="preview hidden">
+      <img id="previewIcon" class="preview-icon" alt="" />
+      <div class="preview-text">
+        <div id="previewSite" class="preview-site"></div>
+        <div id="previewTitle" class="preview-title"></div>
+        <div id="previewTimer" class="preview-timer"></div>
+      </div>
+    </div>
+
+    <div id="emptyBox" class="subtitle">No active site displayed.</div>
+  </div>
+
+  <div class="actions">
+    <button id="blockBtn" class="btn hidden" type="button">Block site</button>
+    <button id="optionsBtn" class="btn btn-primary" style="flex: 1;" type="button">Settings</button>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

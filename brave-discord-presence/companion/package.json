@@ -1,0 +1,13 @@
+{
+  "name": "brave-discord-presence-companion",
+  "version": "1.0.0",
+  "description": "Minimal local HTTP-to-Discord IPC bridge for Brave Rich Presence",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@xhayper/discord-rpc": "^1.5.1"
+  }
+}
