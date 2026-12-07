@@ -8,9 +8,15 @@ The Application ID (also called Client ID) is a long number. You paste it into t
 How to create it
 
 1)Go to discord.com/developers/applications and log in with your Discord account.
+
 2)Click New Application (top right).
+
 3)Name it Brave Browser, accept the terms, and click Create.
+
 4)On the General Information page, copy the Application ID. That's the number you give the companion app.
+
 5)Optionally, upload an app icon (a Brave logo works well).
-6)If you want the small Brave logo on the status, look for Rich Presence → Art Assets in the sidebar and upload the image there with a short name like brave. Discord changes its menu layout from time to time, so the exact label may differ slightly.
+
+6)If you want the small Brave logo on the status, look for Rich Presence → Art Assets in the sidebar and upload the image
+there with a short name like brave. Discord changes its menu layout from time to time, so the exact label may differ slightly.
 
