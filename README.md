@@ -1,22 +1,28 @@
-Discord only lets a program show Rich Presence if it's registered as an "application". Registering is free and takes about a minute. It just gives you a name and an ID.
+## Installation
 
-Right now your profile says "Playing Brave Browser" because Discord detected the Brave app on your PC. With custom Rich Presence, Discord needs to know who is sending the status, and that's what the app is for:
+### Prerequisites
+- **Windows** with the **Discord desktop app** running
+- **Brave** (or any Chromium browser: Chrome, Edge, Vivaldi, Opera)
+- **Node.js 20+** ([nodejs.org](https://nodejs.org/))
 
-The app's name is what appears after "Playing". Name it "Brave Browser" and it looks like your current card.
-The Application ID (also called Client ID) is a long number. You paste it into the companion's config.json so Discord knows the presence comes from your app.
+### Steps
 
-How to create it
+1. **Download the project**
+   - Clone this repository or click **Code → Download ZIP** and extract it.
 
-1)Go to discord.com/developers/applications and log in with your Discord account.
+2. **Start the companion app**
+   - Open the `companion` folder and double-click `start.bat`.
+   - *(First run automatically installs the required dependency.)*
 
-2)Click New Application (top right).
+3. **Load the extension in Brave**
+   - Go to `brave://extensions`
+   - Turn on **Developer mode** (top right).
+   - Click **Load unpacked** and select the `extension` folder.
 
-3)Name it Brave Browser, accept the terms, and click Create.
+4. **Check Discord**
+   - Open any website in Brave — your Discord profile should now show **Playing Brave Browser** with the site icon, name, title, and elapsed timer.
+   - *(If nothing appears, check **Discord Settings → Activity Privacy → Share your detected activities with others**.)*
 
-4)On the General Information page, copy the Application ID. That's the number you give the companion app.
-
-5)Optionally, upload an app icon (a Brave logo works well).
-
-6)If you want the small Brave logo on the status, look for Rich Presence → Art Assets in the sidebar and upload the image
-there with a short name like brave. Discord changes its menu layout from time to time, so the exact label may differ slightly.
-
+### Optional: Customize App Name or Settings
+- **Extension Settings:** Click the extension icon in the toolbar → **Settings** to configure page titles, blocklist/allowlist, custom site names, idle timeout, and continuous vs. per-site timer.
+- **Custom App Name:** To change **"Playing Brave Browser"** to another name, create an app at [discord.com/developers/applications](https://discord.com/developers/applications), copy its **Application ID**, and paste it into `companion/config.json` (or the extension's **Settings**).
