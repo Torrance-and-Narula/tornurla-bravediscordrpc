@@ -1,3 +1,4 @@
+NOTE:THIS APPLICATION IS COMPLETELY VIBE CODED AND HAS 0 WRITTEN CODE.IT WORKS PROPERLY AS PER MY TESTING BUT PROCEED WITH CAUTION.
 ## Installation
 
 ### Prerequisites
@@ -26,3 +27,9 @@
 ### Optional: Customize App Name or Settings
 - **Extension Settings:** Click the extension icon in the toolbar → **Settings** to configure page titles, blocklist/allowlist, custom site names, idle timeout, and continuous vs. per-site timer.
 - **Custom App Name:** To change **"Playing Brave Browser"** to another name, create an app at [discord.com/developers/applications](https://discord.com/developers/applications), copy its **Application ID**, and paste it into `companion/config.json` (or the extension's **Settings**).
+
+
+
+https://discord.gg/VxwxWfCRwk
+My id is torrancebhaiiii
+You can ping me in the server if you are having any issues with the installation process or happen to see any bugs
