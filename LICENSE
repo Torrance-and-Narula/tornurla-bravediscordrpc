@@ -1,121 +1,71 @@
-Creative Commons Legal Code
+PROPRIETARY SOFTWARE LICENSE AND END USER LICENSE AGREEMENT (EULA)
+ALL RIGHTS RESERVED
 
-CC0 1.0 Universal
+Copyright (c) 2026 [Team Name]. All Rights Reserved.
 
-    CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE
-    LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN
-    ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS
-    INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES
-    REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS
-    PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM
-    THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED
-    HEREUNDER.
+LEGAL NOTICE AND DISCLAIMER:
+THIS DOCUMENT IS A BINDING LEGAL AGREEMENT BETWEEN YOU ("USER" OR "LICENSEE") AND [YOUR NAME OR COMPANY NAME] ("LICENSOR"). BY DOWNLOADING, INSTALLING, ACCESSING, COPYING, OR OTHERWISE USING THIS APPLICATION, BROWSER EXTENSION, OR SOFTWARE ("SOFTWARE"), YOU ACKNOWLEDGE THAT YOU HAVE READ, UNDERSTOOD, AND AGREE TO BE BOUND BY ALL TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE TO THESE TERMS, DO NOT DOWNLOAD, INSTALL, ACCESS, OR USE THE SOFTWARE.
 
-Statement of Purpose
+================================================================================
+1. DEFINITIONS
+================================================================================
+1.1 "Software" means the proprietary application, browser extension, executable files, compiled packages (including without limitation .crx, .xpi, .zip, .apk, .ipa, .exe, .dmg, and web bundles), source code, object code, scripts, user interface (UI) and user experience (UX) designs, stylesheets, graphics, icons, logos, audio, text, databases, APIs, and accompanying documentation provided by the Licensor, including all Updates thereto.
+1.2 "Updates" means any patches, bug fixes, enhancements, new versions, feature additions, or modifications to the Software that the Licensor may release from time to time.
+1.3 "Third-Party Components" means any open-source or third-party software libraries, SDKs, or assets bundled with or utilized by the Software that are governed by their own separate license terms.
+1.4 "Store" means any authorized digital distribution platform through which the Software is distributed, including without limitation the Chrome Web Store, Microsoft Edge Add-ons, Firefox Browser Add-ons, Apple App Store, Google Play Store, or the Licensor's official website.
 
-The laws of most jurisdictions throughout the world automatically confer
-exclusive Copyright and Related Rights (defined below) upon the creator
-and subsequent owner(s) (each and all, an "owner") of an original work of
-authorship and/or a database (each, a "Work").
+================================================================================
+2. STATEMENT OF OWNERSHIP AND RESERVATION OF RIGHTS
+================================================================================
+2.1 Exclusive Ownership: The Software is the sole and exclusive intellectual property of the Licensor. The Software is protected by copyright laws, trade secret laws, trademark laws, and international intellectual property treaties worldwide.
+2.2 Licensed, Not Sold: The Software is strictly licensed to you, not sold. Nothing in this Agreement transfers any ownership, title, or intellectual property right in the Software to you or any third party.
+2.3 Full Reservation of Rights: All rights, titles, and interests in and to the Software not expressly granted to you in writing under this Agreement are strictly and exclusively reserved by the Licensor. No implied licenses are granted under this Agreement.
 
-Certain owners wish to permanently relinquish those rights to a Work for
-the purpose of contributing to a commons of creative, cultural and
-scientific works ("Commons") that the public can reliably and without fear
-of later claims of infringement build upon, modify, incorporate in other
-works, reuse and redistribute as freely as possible in any form whatsoever
-and for any purposes, including without limitation commercial purposes.
-These owners may contribute to the Commons to promote the ideal of a free
-culture and the further production of creative, cultural and scientific
-works, or to gain reputation or greater distribution for their Work in
-part through the use and efforts of others.
+================================================================================
+3. GRANT OF LIMITED LICENSE
+================================================================================
+3.1 Scope of Grant: Subject to your strict and continuous compliance with all terms of this Agreement, the Licensor grants you a limited, revocable, non-exclusive, non-transferable, and non-sublicensable license to download, install, and run the Software solely for your personal or internal non-commercial use on compatible devices and web browsers that you own or legally control.
+3.2 Authorized Distribution Channels Only: This license applies solely to copies of the Software obtained directly from the Licensor or an authorized Store. Any copy obtained from an unauthorized mirror, third-party repository, or repackaged source is unlicensed and constitutes copyright infringement.
 
-For these and/or other purposes and motivations, and without any
-expectation of additional consideration or compensation, the person
-associating CC0 with a Work (the "Affirmer"), to the extent that he or she
-is an owner of Copyright and Related Rights in the Work, voluntarily
-elects to apply CC0 to the Work and publicly distribute the Work under its
-terms, with knowledge of his or her Copyright and Related Rights in the
-Work and the meaning and intended legal effect of CC0 on those rights.
+================================================================================
+4. STRICT PROHIBITIONS AND RESTRICTIONS ON USE
+================================================================================
+You shall NOT, directly or indirectly, nor permit, assist, or authorize any third party to:
+4.1 No Copying or Reproduction: Copy, clone, duplicate, mirror, archive, or reproduce the Software, its source code, its compiled extension/app bundle, or its visual design in whole or in part, except as technically required for normal installation and execution on your own device.
+4.2 No Distribution or Sharing: Distribute, redistribute, publish, upload, host, transmit, publicly display, or share the Software or any portion thereof on any website, repository (including GitHub, GitLab, or npm), extension store, app store, or peer-to-peer network.
+4.3 No Modification or Derivative Works: Modify, adapt, alter, translate, localize, customize, patch, or create derivative works, forks, or rebranded versions based upon the Software or any of its assets.
+4.4 No Reverse Engineering: Reverse engineer, decompile, disassemble, unpack, beautify/unminify obfuscated code, inspect for code extraction, or otherwise attempt to derive, reconstruct, or discover the source code, underlying ideas, algorithms, data structures, or trade secrets of the Software, except strictly to the minimum extent expressly permitted by mandatory applicable law notwithstanding this limitation.
+4.5 No Commercial Exploitation: Rent, lease, lend, sell, resell, sublicense, timeshare, monetize, bundle with third-party software, or use the Software to provide commercial services or competing products to third parties without a separate written commercial license signed by the Licensor.
+4.6 No Removal of Notices: Remove, obscure, alter, or tamper with any copyright notices, trademark symbols, proprietary legends, attribution headers, license files, or technical protection mechanisms embedded in the Software.
+4.7 No Unlawful or Abusive Use: Use the Software to violate any applicable local, national, or international law, infringe third-party rights, bypass security controls, scrape protected data unlawfully, or violate the terms of service of any website, browser, or platform.
 
-1. Copyright and Related Rights. A Work made available under CC0 may be
-protected by copyright and related or neighboring rights ("Copyright and
-Related Rights"). Copyright and Related Rights include, but are not
-limited to, the following:
+================================================================================
+5. THIRD-PARTY AND OPEN-SOURCE COMPONENTS
+================================================================================
+5.1 Separate Terms: The Software may incorporate certain Third-Party Components licensed under open-source or third-party agreements. To the extent required by those licenses, the terms of such Third-Party Components apply solely to those specific components and do not grant you any right to copy, modify, or redistribute the proprietary portions of the Software or the Software as a whole.
+5.2 No Warranty on Third-Party Services: The Software may interact with third-party websites, browsers, or APIs. The Licensor does not control and is not responsible for the availability, accuracy, or policies of any third-party services.
 
-  i. the right to reproduce, adapt, distribute, perform, display,
-     communicate, and translate a Work;
- ii. moral rights retained by the original author(s) and/or performer(s);
-iii. publicity and privacy rights pertaining to a person's image or
-     likeness depicted in a Work;
- iv. rights protecting against unfair competition in regards to a Work,
-     subject to the limitations in paragraph 4(a), below;
-  v. rights protecting the extraction, dissemination, use and reuse of data
-     in a Work;
- vi. database rights (such as those arising under Directive 96/9/EC of the
-     European Parliament and of the Council of 11 March 1996 on the legal
-     protection of databases, and under any national implementation
-     thereof, including any amended or successor version of such
-     directive); and
-vii. other similar, equivalent or corresponding rights throughout the
-     world based on applicable law or treaty, and any national
-     implementations thereof.
+================================================================================
+6. DATA, PRIVACY, AND PERMISSIONS
+================================================================================
+6.1 Browser and Device Permissions: To function properly, the Software may request specific browser or operating system permissions (such as storage, active tab access, or network requests). You agree to use the Software only with permissions you are authorized to grant.
+6.2 Privacy Policy: Any collection, storage, or processing of user data by the Software is governed by the Licensor's Privacy Policy, available at [Insert Privacy Policy URL or "within the Store listing"]. By using the Software, you consent to the data practices described therein.
 
-2. Waiver. To the greatest extent permitted by, but not in contravention
-of, applicable law, Affirmer hereby overtly, fully, permanently,
-irrevocably and unconditionally waives, abandons, and surrenders all of
-Affirmer's Copyright and Related Rights and associated claims and causes
-of action, whether now known or unknown (including existing as well as
-future claims and causes of action), in the Work (i) in all territories
-worldwide, (ii) for the maximum duration provided by applicable law or
-treaty (including future time extensions), (iii) in any current or future
-medium and for any number of copies, and (iv) for any purpose whatsoever,
-including without limitation commercial, advertising or promotional
-purposes (the "Waiver"). Affirmer makes the Waiver for the benefit of each
-member of the public at large and to the detriment of Affirmer's heirs and
-successors, fully intending that such Waiver shall not be subject to
-revocation, rescission, cancellation, termination, or any other legal or
-equitable action to disrupt the quiet enjoyment of the Work by the public
-as contemplated by Affirmer's express Statement of Purpose.
+================================================================================
+7. UPDATES, SUPPORT, AND MODIFICATIONS
+================================================================================
+7.1 Automatic or Manual Updates: The Licensor may, in its sole discretion, develop and provide Updates, which may modify, suspend, or discontinue certain features of the Software. All Updates are governed by this Agreement unless accompanied by a separate license.
+7.2 No Obligation of Support: The Licensor has no obligation under this Agreement to provide maintenance, technical support, bug fixes, or future Updates unless separately agreed in writing.
 
-3. Public License Fallback. Should any part of the Waiver for any reason
-be judged legally invalid or ineffective under applicable law, then the
-Waiver shall be preserved to the maximum extent permitted taking into
-account Affirmer's express Statement of Purpose. In addition, to the
-extent the Waiver is so judged Affirmer hereby grants to each affected
-person a royalty-free, non transferable, non sublicensable, non exclusive,
-irrevocable and unconditional license to exercise Affirmer's Copyright and
-Related Rights in the Work (i) in all territories worldwide, (ii) for the
-maximum duration provided by applicable law or treaty (including future
-time extensions), (iii) in any current or future medium and for any number
-of copies, and (iv) for any purpose whatsoever, including without
-limitation commercial, advertising or promotional purposes (the
-"License"). The License shall be deemed effective as of the date CC0 was
-applied by Affirmer to the Work. Should any part of the License for any
-reason be judged legally invalid or ineffective under applicable law, such
-partial invalidity or ineffectiveness shall not invalidate the remainder
-of the License, and in such case Affirmer hereby affirms that he or she
-will not (i) exercise any of his or her remaining Copyright and Related
-Rights in the Work or (ii) assert any associated claims and causes of
-action with respect to the Work, in either case contrary to Affirmer's
-express Statement of Purpose.
+================================================================================
+8. TERM AND TERMINATION
+================================================================================
+8.1 Duration: This Agreement is effective from the moment you first download, install, or access the Software and continues until terminated.
+8.2 Termination by User: You may terminate this Agreement at any time by permanently uninstalling the Software and destroying all copies in your possession or control.
+8.3 Automatic Termination upon Breach: Without prejudice to any other rights or remedies, this Agreement and your license will terminate automatically and immediately without prior notice if you breach any provision of this Agreement.
+8.4 Effect of Termination: Upon termination for any reason, you must immediately cease all use of the Software and permanently delete and destroy all copies, backups, and extracts of the Software on all devices. Sections 2, 4, 5, 8.4, 9, 10, 11, and 12 shall survive termination.
 
-4. Limitations and Disclaimers.
-
- a. No trademark or patent rights held by Affirmer are waived, abandoned,
-    surrendered, licensed or otherwise affected by this document.
- b. Affirmer offers the Work as-is and makes no representations or
-    warranties of any kind concerning the Work, express, implied,
-    statutory or otherwise, including without limitation warranties of
-    title, merchantability, fitness for a particular purpose, non
-    infringement, or the absence of latent or other defects, accuracy, or
-    the present or absence of errors, whether or not discoverable, all to
-    the greatest extent permissible under applicable law.
- c. Affirmer disclaims responsibility for clearing rights of other persons
-    that may apply to the Work or any use thereof, including without
-    limitation any person's Copyright and Related Rights in the Work.
-    Further, Affirmer disclaims responsibility for obtaining any necessary
-    consents, permissions or other rights required for any use of the
-    Work.
- d. Affirmer understands and acknowledges that Creative Commons is not a
-    party to this document and has no duty or obligation with respect to
-    this CC0 or use of the Work.
+================================================================================
+9. DISCLAIMER OF WARRANTIES
+================================================================================
+9.1 AS-IS BASIS: TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED STRICTLY "AS IS" AND "AS AVAILABLE," WITH ALL FAULTS AND DEFECTS, AND WITHOUT WARRANTY OF ANY KIND.
