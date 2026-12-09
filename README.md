@@ -1,4 +1,5 @@
-NOTE:THIS APPLICATION IS COMPLETELY VIBE CODED AND HAS 0 WRITTEN CODE. IT WORKS PROPERLY AS PER MY TESTING BUT PROCEED WITH CAUTION.
+Disclaimer: This application was built using AI-assisted development ("vibe coded"). While it has been tested and functions as expected, please review and use it at your own discretion.
+
 ## Installation
 
 ### Prerequisites
